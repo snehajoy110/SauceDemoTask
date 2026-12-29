@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="saucedemo.test.SauceDemoLoginTest">
+        <methods>
+          <include name="beforeMethod"/>
+          <include name="loginMethod"/>
+          <include name="setUp"/>
+          <include name="bowserClose"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- saucedemo.test.SauceDemoLoginTest -->
+      <class name="saucedemo.test.SauceDemoCartTest">
+        <methods>
+          <include name="validateTextCart"/>
+          <include name="beforeMethod"/>
+          <include name="buttonPresent"/>
+          <include name="checkoutTextVerification"/>
+          <include name="clickCartIcon"/>
+          <include name="setUp"/>
+          <include name="bowserClose"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- saucedemo.test.SauceDemoCartTest -->
+      <class name="saucedemo.test.CheckoutTest">
+        <methods>
+          <include name="beforeMethod"/>
+          <include name="continueCheckout"/>
+          <include name="checkoutButtonClick"/>
+          <include name="validateText"/>
+          <include name="displayButton"/>
+          <include name="setUp"/>
+          <include name="bowserClose"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- saucedemo.test.CheckoutTest -->
+      <class name="saucedemo.test.SauceDemoHomeTest">
+        <methods>
+          <include name="beforeMethod"/>
+          <include name="addProducts"/>
+          <include name="buttonTextValidation"/>
+          <include name="setUp"/>
+          <include name="bowserClose"/>
+          <include name="prodTextVerification"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- saucedemo.test.SauceDemoHomeTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
